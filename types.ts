@@ -18,6 +18,7 @@ export interface ComparisonData {
   range: number;
   capacity: number;
   length: number;
+  speed: number;
 }
 
 export interface ChatMessage {
